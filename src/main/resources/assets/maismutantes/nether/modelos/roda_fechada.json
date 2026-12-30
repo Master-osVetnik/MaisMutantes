@@ -1,0 +1,83 @@
+{
+ "nome": "Roda de Fogo fechada",
+ "preso_a": "corpo",
+ "origem": "pivô do corpo do jogador",
+ "tamanho_da_pele": [
+  128,
+  4
+ ],
+ "pele": {
+  "normal": "roda_fechada.png"
+ },
+ "partes": [
+  {
+   "nome": "costas",
+   "pai": null,
+   "pivo": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotacao": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "caixas": [
+    {
+     "canto": [
+      -1.0,
+      4.6,
+      1.8
+     ],
+     "tamanho": [
+      2,
+      2,
+      1
+     ],
+     "crescer": [
+      0.0,
+      0.0,
+      -0.2
+     ],
+     "textura": "pele",
+     "uv": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "costas/roda",
+   "pai": "costas",
+   "pivo": [
+    0.0,
+    5.6,
+    2.95
+   ],
+   "rotacao": [
+    0.0,
+    90.0,
+    0.0
+   ],
+   "escala": 0.36,
+   "arma": "roda_de_fogo"
+  },
+  {
+   "nome": "costas/roda/brilho",
+   "pai": "costas/roda",
+   "pivo": [
+    0,
+    0,
+    0
+   ],
+   "rotacao": [
+    0,
+    0,
+    0
+   ],
+   "arma": "roda_de_fogo_brilho"
+  }
+ ]
+}

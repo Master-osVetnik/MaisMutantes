@@ -1,0 +1,13 @@
+.gradle/
+build/
+run*/
+logs/
+.idea/
+.vscode/
+*.iml
+__pycache__/
+venv/
+modelos.json
+
+# Mods de outros autores: nunca enviar
+libs/

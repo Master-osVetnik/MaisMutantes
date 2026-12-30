@@ -1,0 +1,14 @@
+{
+ "nome": "Botas de Strider",
+ "preso_a": "pernas",
+ "origem": "pivô do corpo; cada parte já está no pivô da sua perna",
+ "tamanho_da_pele": [
+  128,
+  8
+ ],
+ "pele": "botas_3d.png",
+ "partes": [
+  {"nome": "perna_direita", "pai": null, "pivo": [-1.9, 12.0, 0.0], "rotacao": [0.0, 0.0, 0.0], "caixas": [{"canto": [-2.62, 5.6, -2.0], "tamanho": [4, 4, 4], "crescer": [0.5, 0.5, 0.5], "textura": "pele", "uv": [0, 0]}, {"canto": [-2.92, 4.6, -2.0], "tamanho": [4, 1, 4], "crescer": [0.8, 0.8, 0.8], "textura": "pele", "uv": [52, 0]}, {"canto": [-2.74, 9.4, -3.0], "tamanho": [4, 2, 5], "crescer": [0.62, 0.62, 0.62], "textura": "pele", "uv": [16, 0]}, {"canto": [-2.76, 11.6, -3.0], "tamanho": [4, 1, 5], "crescer": [0.64, 0.64, 0.64], "textura": "pele", "brilha": true, "uv": [34, 0]}, {"canto": [-4.75, 6.2, -1.5], "tamanho": [2, 1, 1], "crescer": [-0.25, -0.25, -0.25], "textura": "pele", "uv": [68, 0]}, {"canto": [-4.75, 7.9, 0.5], "tamanho": [2, 1, 1], "crescer": [-0.25, -0.25, -0.25], "textura": "pele", "uv": [68, 0]}]},
+  {"nome": "perna_esquerda", "pai": null, "pivo": [1.9, 12.0, 0.0], "rotacao": [0.0, 0.0, 0.0], "caixas": [{"canto": [-1.38, 5.6, -2.0], "tamanho": [4, 4, 4], "crescer": [0.5, 0.5, 0.5], "textura": "pele", "uv": [0, 0]}, {"canto": [-1.08, 4.6, -2.0], "tamanho": [4, 1, 4], "crescer": [0.8, 0.8, 0.8], "textura": "pele", "uv": [52, 0]}, {"canto": [-1.26, 9.4, -3.0], "tamanho": [4, 2, 5], "crescer": [0.62, 0.62, 0.62], "textura": "pele", "uv": [16, 0]}, {"canto": [-1.24, 11.6, -3.0], "tamanho": [4, 1, 5], "crescer": [0.64, 0.64, 0.64], "textura": "pele", "brilha": true, "uv": [34, 0]}, {"canto": [2.75, 6.2, -1.5], "tamanho": [2, 1, 1], "crescer": [-0.25, -0.25, -0.25], "textura": "pele", "uv": [68, 0]}, {"canto": [2.75, 7.9, 0.5], "tamanho": [2, 1, 1], "crescer": [-0.25, -0.25, -0.25], "textura": "pele", "uv": [68, 0]}]}
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "replace": false,
+ "values": [
+  "minecraft:ender_dragon",
+  "minecraft:wither",
+  "minecraft:warden",
+  "minecraft:elder_guardian",
+  {
+   "id": "#forge:bosses",
+   "required": false
+  },
+  {
+   "id": "mutantmonsters:mutant_zombie",
+   "required": false
+  },
+  {
+   "id": "mutantmonsters:mutant_creeper",
+   "required": false
+  },
+  {
+   "id": "mutantmonsters:mutant_skeleton",
+   "required": false
+  },
+  {
+   "id": "mutantmonsters:mutant_enderman",
+   "required": false
+  },
+  {
+   "id": "mutantmonsters:mutant_snow_golem",
+   "required": false
+  }
+ ]
+}

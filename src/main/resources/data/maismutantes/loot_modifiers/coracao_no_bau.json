@@ -1,0 +1,19 @@
+{
+ "type": "maismutantes:coracao_warden",
+ "bau": true,
+ "conditions": [
+  {
+   "condition": "minecraft:any_of",
+   "terms": [
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "minecraft:chests/ancient_city"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "minecraft:chests/ancient_city_ice_box"
+    }
+   ]
+  }
+ ]
+}

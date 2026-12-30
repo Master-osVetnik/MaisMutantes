@@ -1,0 +1,79 @@
+{
+ "type": "minecraft:entity",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "maismutantes:ovo_explosivo",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 8
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:killed_by_player"
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:chicken",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 5,
+        "max": 9
+       }
+      },
+      {
+       "function": "minecraft:looting_enchant",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 0,
+        "max": 2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:feather",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 8,
+        "max": 16
+       }
+      },
+      {
+       "function": "minecraft:looting_enchant",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 0,
+        "max": 2
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

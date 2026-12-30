@@ -1,0 +1,13 @@
+{
+ "nome": "Manopla Podre, opção C (braçadeira)",
+ "preso_a": "braço direito",
+ "origem": "pivô do braço direito do jogador; no braço esquerdo, espelhar o x",
+ "tamanho_da_pele": [
+  128,
+  16
+ ],
+ "pele": "manopla_podre.png",
+ "partes": [
+  {"nome": "mao", "pai": null, "pivo": [-1.0, 0.0, 0.0], "rotacao": [0.0, 0.0, 0.0], "caixas": [{"canto": [-2.95, 2.6, -2.5], "tamanho": [5, 5, 5], "crescer": [0.0, 0.0, 0.0], "textura": "pele", "uv": [0, 0]}, {"canto": [-2.95, 7.2, -2.5], "tamanho": [5, 2, 5], "crescer": [0.12, 0.12, 0.12], "textura": "pele", "uv": [30, 0]}, {"canto": [-2.95, 1.9, -2.5], "tamanho": [5, 1, 5], "crescer": [0.05, 0.05, 0.05], "textura": "pele", "uv": [50, 0]}, {"canto": [-3.9, 2.6, -2.0], "tamanho": [1, 5, 4], "crescer": [0.2, 0.2, 0.2], "textura": "pele", "uv": [20, 0]}, {"canto": [-4.0, 7.3, -1.0], "tamanho": [1, 2, 2], "crescer": [0.2, 0.2, 0.2], "textura": "pele", "uv": [90, 0]}, {"canto": [-2.95, 3.3, -2.5], "tamanho": [5, 1, 5], "crescer": [0.22, 0.22, 0.22], "textura": "pele", "uv": [70, 0]}, {"canto": [-2.95, 5.9, -2.5], "tamanho": [5, 1, 5], "crescer": [0.22, 0.22, 0.22], "textura": "pele", "uv": [70, 0]}, {"canto": [-4.6, 2.9, -1.5], "tamanho": [1, 2, 1], "crescer": [0.0, 0.0, 0.0], "textura": "pele", "uv": [96, 0]}, {"canto": [-4.6, 2.9, 0.5], "tamanho": [1, 2, 1], "crescer": [0.0, 0.0, 0.0], "textura": "pele", "uv": [96, 0]}]}
+ ]
+}

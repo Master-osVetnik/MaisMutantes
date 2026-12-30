@@ -1,0 +1,139 @@
+{
+ "nome": "Strider",
+ "unidade": "1 = 1/16 de bloco; y cresce para baixo; frente = z negativo; chão em y=24",
+ "rotacao": "graus, na ordem do ModelPart (aplica x, depois y, depois z)",
+ "escala_no_jogo": 1.0,
+ "altura_em_blocos": 5.1,
+ "texturas_do_minecraft": {
+  "minecraft:textures/block/magma.png": [
+   16,
+   48
+  ],
+  "minecraft:textures/block/nether_sprouts.png": [
+   16,
+   16
+  ],
+  "minecraft:textures/block/netherrack.png": [
+   16,
+   16
+  ],
+  "minecraft:textures/block/shroomlight.png": [
+   16,
+   16
+  ],
+  "minecraft:textures/block/twisting_vines_plant.png": [
+   16,
+   16
+  ],
+  "minecraft:textures/block/warped_fungus.png": [
+   16,
+   16
+  ],
+  "minecraft:textures/block/warped_nylium.png": [
+   16,
+   16
+  ],
+  "minecraft:textures/block/warped_roots.png": [
+   16,
+   16
+  ],
+  "minecraft:textures/block/warped_stem.png": [
+   16,
+   80
+  ],
+  "minecraft:textures/block/warped_wart_block.png": [
+   16,
+   16
+  ],
+  "minecraft:textures/entity/strider/strider.png": [
+   64,
+   128
+  ]
+ },
+ "assentos": {
+  "explicacao": "quadril do jogador sentado, no espaço da parte c (acompanha o balanço); pernas para a frente",
+  "lugares": [
+   {
+    "nome": "na frente",
+    "ponto": [
+     -3.0,
+     -14.4,
+     -12.6
+    ]
+   },
+   {
+    "nome": "atrás",
+    "ponto": [
+     -7.5,
+     -14.4,
+     11.0
+    ]
+   }
+  ],
+  "em_blocos": [
+   {
+    "nome": "na frente",
+    "x": 0.188,
+    "altura": 3.275,
+    "frente": 0.787
+   },
+   {
+    "nome": "atrás",
+    "x": 0.469,
+    "altura": 3.275,
+    "frente": -0.688
+   }
+  ],
+  "esconder_com_sela": [
+   "c/il/za",
+   "c/il/zb",
+   "c/il/zd"
+  ]
+ },
+ "partes": [
+  {"nome": "c", "pai": null, "pivo": [0.0, -14.0, 0.0], "rotacao": [-3.0, 0.0, 0.0], "caixas": [{"canto": [-8.0, -5.6, -8.0], "tamanho": [16, 14, 16], "crescer": [3.2, 2.8, 3.2], "uv": [0, 0], "textura": "minecraft:textures/entity/strider/strider.png"}], "blocos": [{"canto": [-13.0, -11.0, -13.0], "tamanho": [26.0, 4.0, 26.0], "textura": "minecraft:textures/block/netherrack.png", "uv_por_face": {"frente": [0, 0, 16, 4], "tras": [0, 0, 16, 4], "dir": [0, 0, 16, 4], "esq": [0, 0, 16, 4], "cima": [0, 0, 16, 16], "baixo": [0, 0, 16, 16]}}, {"canto": [-13.4, -12.4, -13.4], "tamanho": [26.8, 2.0, 26.8], "textura": "minecraft:textures/block/warped_nylium.png", "uv_por_face": {"frente": [0, 0, 16, 2], "tras": [0, 0, 16, 2], "dir": [0, 0, 16, 2], "esq": [0, 0, 16, 2], "cima": [0, 0, 16, 16], "baixo": [0, 0, 16, 16]}}]},
+  {"nome": "c/cd0", "pai": "c", "pivo": [-11.2, -4.2, -11.2], "rotacao": [0.0, 0.0, -20.0], "caixas": [{"canto": [-15.0, 0.0, 4.0], "tamanho": [12, 0, 16], "crescer": [3.0, 0.0, 4.0], "uv": [16, 33], "textura": "minecraft:textures/entity/strider/strider.png"}]},
+  {"nome": "c/ce0", "pai": "c", "pivo": [11.2, -4.2, -11.2], "rotacao": [0.0, 0.0, 20.0], "caixas": [{"canto": [3.0, 0.0, 4.0], "tamanho": [12, 0, 16], "crescer": [3.0, 0.0, 4.0], "uv": [16, 33], "textura": "minecraft:textures/entity/strider/strider.png", "espelhada": true}]},
+  {"nome": "c/cd1", "pai": "c", "pivo": [-11.2, 0.0, -11.2], "rotacao": [0.0, 0.0, -30.0], "caixas": [{"canto": [-15.0, 0.0, 4.0], "tamanho": [12, 0, 16], "crescer": [3.0, 0.0, 4.0], "uv": [16, 49], "textura": "minecraft:textures/entity/strider/strider.png"}]},
+  {"nome": "c/ce1", "pai": "c", "pivo": [11.2, 0.0, -11.2], "rotacao": [0.0, 0.0, 30.0], "caixas": [{"canto": [3.0, 0.0, 4.0], "tamanho": [12, 0, 16], "crescer": [3.0, 0.0, 4.0], "uv": [16, 49], "textura": "minecraft:textures/entity/strider/strider.png", "espelhada": true}]},
+  {"nome": "c/cd2", "pai": "c", "pivo": [-11.2, 4.2, -11.2], "rotacao": [0.0, 0.0, -40.0], "caixas": [{"canto": [-15.0, 0.0, 4.0], "tamanho": [12, 0, 16], "crescer": [3.0, 0.0, 4.0], "uv": [16, 65], "textura": "minecraft:textures/entity/strider/strider.png"}]},
+  {"nome": "c/ce2", "pai": "c", "pivo": [11.2, 4.2, -11.2], "rotacao": [0.0, 0.0, 40.0], "caixas": [{"canto": [3.0, 0.0, 4.0], "tamanho": [12, 0, 16], "crescer": [3.0, 0.0, 4.0], "uv": [16, 65], "textura": "minecraft:textures/entity/strider/strider.png", "espelhada": true}]},
+  {"nome": "c/il", "pai": "c", "pivo": [0.0, -4.0, 0.0], "rotacao": [0.0, 0.0, 0.0]},
+  {"nome": "c/il/fu1", "pai": "c/il", "pivo": [4.0, -8.4, 4.0], "rotacao": [-4.0, 0.0, 4.0], "blocos": [{"canto": [-1.5, -22.0, -1.5], "tamanho": [3.0, 22.0, 3.0], "textura": "minecraft:textures/block/warped_stem.png", "uv_por_face": {"frente": [0, 0, 3, 16], "tras": [0, 0, 3, 16], "dir": [0, 0, 3, 16], "esq": [0, 0, 3, 16], "cima": [0, 0, 3, 3], "baixo": [0, 0, 3, 3]}}, {"canto": [-7.5, -26.0, -7.5], "tamanho": [15.0, 4.5, 15.0], "textura": "minecraft:textures/block/warped_wart_block.png", "uv_por_face": {"frente": [0, 0, 15, 4], "tras": [0, 0, 15, 4], "dir": [0, 0, 15, 4], "esq": [0, 0, 15, 4], "cima": [0, 0, 15, 15], "baixo": [0, 0, 15, 15]}}, {"canto": [-5.9, -29.0, -5.9], "tamanho": [11.8, 3.0, 11.8], "textura": "minecraft:textures/block/warped_wart_block.png", "uv_por_face": {"frente": [0, 0, 12, 3], "tras": [0, 0, 12, 3], "dir": [0, 0, 12, 3], "esq": [0, 0, 12, 3], "cima": [0, 0, 12, 12], "baixo": [0, 0, 12, 12]}}, {"canto": [5.4, -23.5, -7.8], "tamanho": [2.6, 2.6, 2.6], "textura": "minecraft:textures/block/shroomlight.png", "uv_por_face": {"frente": [0, 0, 3, 3], "tras": [0, 0, 3, 3], "dir": [0, 0, 3, 3], "esq": [0, 0, 3, 3], "cima": [0, 0, 3, 3], "baixo": [0, 0, 3, 3]}, "brilha": true}, {"canto": [-7.2, -23.1, 5.4], "tamanho": [2.2, 2.2, 2.2], "textura": "minecraft:textures/block/shroomlight.png", "uv_por_face": {"frente": [0, 0, 2, 2], "tras": [0, 0, 2, 2], "dir": [0, 0, 2, 2], "esq": [0, 0, 2, 2], "cima": [0, 0, 2, 2], "baixo": [0, 0, 2, 2]}, "brilha": true}]},
+  {"nome": "c/il/fu1/ci0", "pai": "c/il/fu1", "pivo": [-6.3, -21.5, -6.3], "rotacao": [0.0, 45.0, 0.0], "blocos": [{"canto": [-2.0, 0.0, 0.0], "tamanho": [4.0, 8.0, 0.0], "textura": "minecraft:textures/block/twisting_vines_plant.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16]}}]},
+  {"nome": "c/il/fu1/ci1", "pai": "c/il/fu1", "pivo": [6.3, -21.5, 6.3], "rotacao": [0.0, 45.0, 0.0], "blocos": [{"canto": [-2.0, 0.0, 0.0], "tamanho": [4.0, 8.0, 0.0], "textura": "minecraft:textures/block/twisting_vines_plant.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16]}}]},
+  {"nome": "c/il/fu1/ci2", "pai": "c/il/fu1", "pivo": [-6.3, -21.5, 6.3], "rotacao": [0.0, 45.0, 0.0], "blocos": [{"canto": [-2.0, 0.0, 0.0], "tamanho": [4.0, 8.0, 0.0], "textura": "minecraft:textures/block/twisting_vines_plant.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16]}}]},
+  {"nome": "c/il/fu2", "pai": "c/il", "pivo": [-7.5, -8.4, -3.0], "rotacao": [3.0, 0.0, -9.0], "blocos": [{"canto": [-1.5, -12.0, -1.5], "tamanho": [3.0, 12.0, 3.0], "textura": "minecraft:textures/block/warped_stem.png", "uv_por_face": {"frente": [0, 0, 3, 12], "tras": [0, 0, 3, 12], "dir": [0, 0, 3, 12], "esq": [0, 0, 3, 12], "cima": [0, 0, 3, 3], "baixo": [0, 0, 3, 3]}}, {"canto": [-5.0, -16.0, -5.0], "tamanho": [10.0, 4.5, 10.0], "textura": "minecraft:textures/block/warped_wart_block.png", "uv_por_face": {"frente": [0, 0, 10, 4], "tras": [0, 0, 10, 4], "dir": [0, 0, 10, 4], "esq": [0, 0, 10, 4], "cima": [0, 0, 10, 10], "baixo": [0, 0, 10, 10]}}, {"canto": [-3.4, -19.0, -3.4], "tamanho": [6.8, 3.0, 6.8], "textura": "minecraft:textures/block/warped_wart_block.png", "uv_por_face": {"frente": [0, 0, 7, 3], "tras": [0, 0, 7, 3], "dir": [0, 0, 7, 3], "esq": [0, 0, 7, 3], "cima": [0, 0, 7, 7], "baixo": [0, 0, 7, 7]}}, {"canto": [2.9, -13.5, -5.3], "tamanho": [2.6, 2.6, 2.6], "textura": "minecraft:textures/block/shroomlight.png", "uv_por_face": {"frente": [0, 0, 3, 3], "tras": [0, 0, 3, 3], "dir": [0, 0, 3, 3], "esq": [0, 0, 3, 3], "cima": [0, 0, 3, 3], "baixo": [0, 0, 3, 3]}, "brilha": true}, {"canto": [-4.7, -13.1, 2.9], "tamanho": [2.2, 2.2, 2.2], "textura": "minecraft:textures/block/shroomlight.png", "uv_por_face": {"frente": [0, 0, 2, 2], "tras": [0, 0, 2, 2], "dir": [0, 0, 2, 2], "esq": [0, 0, 2, 2], "cima": [0, 0, 2, 2], "baixo": [0, 0, 2, 2]}, "brilha": true}]},
+  {"nome": "c/il/fu2/ci0", "pai": "c/il/fu2", "pivo": [-4.2, -11.5, -4.2], "rotacao": [0.0, 45.0, 0.0], "blocos": [{"canto": [-2.0, 0.0, 0.0], "tamanho": [4.0, 8.0, 0.0], "textura": "minecraft:textures/block/twisting_vines_plant.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16]}}]},
+  {"nome": "c/il/fu2/ci1", "pai": "c/il/fu2", "pivo": [4.2, -11.5, 4.2], "rotacao": [0.0, 45.0, 0.0], "blocos": [{"canto": [-2.0, 0.0, 0.0], "tamanho": [4.0, 8.0, 0.0], "textura": "minecraft:textures/block/twisting_vines_plant.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16]}}]},
+  {"nome": "c/il/fu2/ci2", "pai": "c/il/fu2", "pivo": [-4.2, -11.5, 4.2], "rotacao": [0.0, 45.0, 0.0], "blocos": [{"canto": [-2.0, 0.0, 0.0], "tamanho": [4.0, 8.0, 0.0], "textura": "minecraft:textures/block/twisting_vines_plant.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16]}}]},
+  {"nome": "c/il/fu3", "pai": "c/il", "pivo": [8.5, -8.4, -8.0], "rotacao": [8.0, 0.0, 10.0], "blocos": [{"canto": [-1.5, -7.0, -1.5], "tamanho": [3.0, 7.0, 3.0], "textura": "minecraft:textures/block/warped_stem.png", "uv_por_face": {"frente": [0, 0, 3, 7], "tras": [0, 0, 3, 7], "dir": [0, 0, 3, 7], "esq": [0, 0, 3, 7], "cima": [0, 0, 3, 3], "baixo": [0, 0, 3, 3]}}, {"canto": [-3.5, -11.0, -3.5], "tamanho": [7.0, 4.5, 7.0], "textura": "minecraft:textures/block/warped_wart_block.png", "uv_por_face": {"frente": [0, 0, 7, 4], "tras": [0, 0, 7, 4], "dir": [0, 0, 7, 4], "esq": [0, 0, 7, 4], "cima": [0, 0, 7, 7], "baixo": [0, 0, 7, 7]}}, {"canto": [-1.9, -14.0, -1.9], "tamanho": [3.8, 3.0, 3.8], "textura": "minecraft:textures/block/warped_wart_block.png", "uv_por_face": {"frente": [0, 0, 4, 3], "tras": [0, 0, 4, 3], "dir": [0, 0, 4, 3], "esq": [0, 0, 4, 3], "cima": [0, 0, 4, 4], "baixo": [0, 0, 4, 4]}}, {"canto": [1.4, -8.5, -3.8], "tamanho": [2.6, 2.6, 2.6], "textura": "minecraft:textures/block/shroomlight.png", "uv_por_face": {"frente": [0, 0, 3, 3], "tras": [0, 0, 3, 3], "dir": [0, 0, 3, 3], "esq": [0, 0, 3, 3], "cima": [0, 0, 3, 3], "baixo": [0, 0, 3, 3]}, "brilha": true}, {"canto": [-3.2, -8.1, 1.4], "tamanho": [2.2, 2.2, 2.2], "textura": "minecraft:textures/block/shroomlight.png", "uv_por_face": {"frente": [0, 0, 2, 2], "tras": [0, 0, 2, 2], "dir": [0, 0, 2, 2], "esq": [0, 0, 2, 2], "cima": [0, 0, 2, 2], "baixo": [0, 0, 2, 2]}, "brilha": true}]},
+  {"nome": "c/il/fu3/ci0", "pai": "c/il/fu3", "pivo": [-2.94, -6.5, -2.94], "rotacao": [0.0, 45.0, 0.0], "blocos": [{"canto": [-2.0, 0.0, 0.0], "tamanho": [4.0, 8.0, 0.0], "textura": "minecraft:textures/block/twisting_vines_plant.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16]}}]},
+  {"nome": "c/il/fu3/ci1", "pai": "c/il/fu3", "pivo": [2.94, -6.5, 2.94], "rotacao": [0.0, 45.0, 0.0], "blocos": [{"canto": [-2.0, 0.0, 0.0], "tamanho": [4.0, 8.0, 0.0], "textura": "minecraft:textures/block/twisting_vines_plant.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16]}}]},
+  {"nome": "c/il/fu3/ci2", "pai": "c/il/fu3", "pivo": [-2.94, -6.5, 2.94], "rotacao": [0.0, 45.0, 0.0], "blocos": [{"canto": [-2.0, 0.0, 0.0], "tamanho": [4.0, 8.0, 0.0], "textura": "minecraft:textures/block/twisting_vines_plant.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16]}}]},
+  {"nome": "c/il/za", "pai": "c/il", "pivo": [-1.0, -8.4, -9.0], "rotacao": [0.0, 0.0, 0.0]},
+  {"nome": "c/il/za/z1", "pai": "c/il/za", "pivo": [0.0, 0.0, 0.0], "rotacao": [0.0, 45.0, 0.0], "blocos": [{"canto": [-4.0, -8.0, 0.0], "tamanho": [8.0, 8.0, 0.0], "textura": "minecraft:textures/block/warped_fungus.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16]}}]},
+  {"nome": "c/il/za/z2", "pai": "c/il/za", "pivo": [0.0, 0.0, 0.0], "rotacao": [0.0, -45.0, 0.0], "blocos": [{"canto": [-4.0, -8.0, 0.0], "tamanho": [8.0, 8.0, 0.0], "textura": "minecraft:textures/block/warped_fungus.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16]}}]},
+  {"nome": "c/il/zb", "pai": "c/il", "pivo": [-9.0, -8.4, 8.0], "rotacao": [0.0, 0.0, 0.0]},
+  {"nome": "c/il/zb/z1", "pai": "c/il/zb", "pivo": [0.0, 0.0, 0.0], "rotacao": [0.0, 45.0, 0.0], "blocos": [{"canto": [-3.5, -7.0, 0.0], "tamanho": [7.0, 7.0, 0.0], "textura": "minecraft:textures/block/warped_fungus.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16]}}]},
+  {"nome": "c/il/zb/z2", "pai": "c/il/zb", "pivo": [0.0, 0.0, 0.0], "rotacao": [0.0, -45.0, 0.0], "blocos": [{"canto": [-3.5, -7.0, 0.0], "tamanho": [7.0, 7.0, 0.0], "textura": "minecraft:textures/block/warped_fungus.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16]}}]},
+  {"nome": "c/il/zc", "pai": "c/il", "pivo": [2.0, -8.4, -6.0], "rotacao": [0.0, 0.0, 0.0]},
+  {"nome": "c/il/zc/z1", "pai": "c/il/zc", "pivo": [0.0, 0.0, 0.0], "rotacao": [0.0, 45.0, 0.0], "blocos": [{"canto": [-4.5, -9.0, 0.0], "tamanho": [9.0, 9.0, 0.0], "textura": "minecraft:textures/block/warped_roots.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16]}}]},
+  {"nome": "c/il/zc/z2", "pai": "c/il/zc", "pivo": [0.0, 0.0, 0.0], "rotacao": [0.0, -45.0, 0.0], "blocos": [{"canto": [-4.5, -9.0, 0.0], "tamanho": [9.0, 9.0, 0.0], "textura": "minecraft:textures/block/warped_roots.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16]}}]},
+  {"nome": "c/il/zd", "pai": "c/il", "pivo": [-3.0, -8.4, 9.0], "rotacao": [0.0, 0.0, 0.0]},
+  {"nome": "c/il/zd/z1", "pai": "c/il/zd", "pivo": [0.0, 0.0, 0.0], "rotacao": [0.0, 45.0, 0.0], "blocos": [{"canto": [-4.5, -9.0, 0.0], "tamanho": [9.0, 9.0, 0.0], "textura": "minecraft:textures/block/nether_sprouts.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16]}}]},
+  {"nome": "c/il/zd/z2", "pai": "c/il/zd", "pivo": [0.0, 0.0, 0.0], "rotacao": [0.0, -45.0, 0.0], "blocos": [{"canto": [-4.5, -9.0, 0.0], "tamanho": [9.0, 9.0, 0.0], "textura": "minecraft:textures/block/nether_sprouts.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16]}}]},
+  {"nome": "c/il/ze", "pai": "c/il", "pivo": [10.0, -8.4, 2.0], "rotacao": [0.0, 0.0, 0.0]},
+  {"nome": "c/il/ze/z1", "pai": "c/il/ze", "pivo": [0.0, 0.0, 0.0], "rotacao": [0.0, 45.0, 0.0], "blocos": [{"canto": [-4.0, -8.0, 0.0], "tamanho": [8.0, 8.0, 0.0], "textura": "minecraft:textures/block/warped_roots.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16]}}]},
+  {"nome": "c/il/ze/z2", "pai": "c/il/ze", "pivo": [0.0, 0.0, 0.0], "rotacao": [0.0, -45.0, 0.0], "blocos": [{"canto": [-4.0, -8.0, 0.0], "tamanho": [8.0, 8.0, 0.0], "textura": "minecraft:textures/block/warped_roots.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16]}}]},
+  {"nome": "c/pd0", "pai": "c", "pivo": [-13.6, -8.0, -6.0], "rotacao": [0.0, 90.0, 0.0], "blocos": [{"canto": [-3.5, 0.0, 0.0], "tamanho": [7.0, 12.0, 0.0], "textura": "minecraft:textures/block/twisting_vines_plant.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16]}}]},
+  {"nome": "c/pd1", "pai": "c", "pivo": [13.6, -8.0, 3.0], "rotacao": [0.0, 90.0, 0.0], "blocos": [{"canto": [-3.5, 0.0, 0.0], "tamanho": [7.0, 15.0, 0.0], "textura": "minecraft:textures/block/twisting_vines_plant.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16]}}]},
+  {"nome": "c/pd2", "pai": "c", "pivo": [-13.6, -8.0, 7.0], "rotacao": [0.0, 90.0, 0.0], "blocos": [{"canto": [-3.5, 0.0, 0.0], "tamanho": [7.0, 16.0, 0.0], "textura": "minecraft:textures/block/twisting_vines_plant.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16]}}]},
+  {"nome": "c/pd3", "pai": "c", "pivo": [5.0, -8.0, 13.6], "rotacao": [0.0, 0.0, 0.0], "blocos": [{"canto": [-3.5, 0.0, 0.0], "tamanho": [7.0, 14.0, 0.0], "textura": "minecraft:textures/block/twisting_vines_plant.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16]}}]},
+  {"nome": "c/pd4", "pai": "c", "pivo": [-8.0, -8.0, -13.6], "rotacao": [0.0, 0.0, 0.0], "blocos": [{"canto": [-3.5, 0.0, 0.0], "tamanho": [7.0, 9.0, 0.0], "textura": "minecraft:textures/block/twisting_vines_plant.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16]}}]},
+  {"nome": "a", "pai": null, "pivo": [-8.0, -4.0, -7.0], "rotacao": [-13.0, 0.0, 10.0], "caixas": [{"canto": [-2.0, 6.375, -2.0], "tamanho": [4, 17, 4], "crescer": [0.7, 6.375, 0.7], "uv": [0, 32], "textura": "minecraft:textures/entity/strider/strider.png"}], "blocos": [{"canto": [-3.3, 25.0, -3.3], "tamanho": [6.6, 4.0, 6.6], "textura": "minecraft:textures/block/magma.png", "uv_por_face": {"frente": [0, 0, 7, 4], "tras": [0, 0, 7, 4], "dir": [0, 0, 7, 4], "esq": [0, 0, 7, 4], "cima": [0, 0, 7, 7], "baixo": [0, 0, 7, 7]}, "brilha": true}]},
+  {"nome": "b", "pai": null, "pivo": [8.0, -4.0, -7.0], "rotacao": [-13.0, 0.0, -10.0], "caixas": [{"canto": [-2.0, 6.375, -2.0], "tamanho": [4, 17, 4], "crescer": [0.7, 6.375, 0.7], "uv": [0, 55], "textura": "minecraft:textures/entity/strider/strider.png"}], "blocos": [{"canto": [-3.3, 25.0, -3.3], "tamanho": [6.6, 4.0, 6.6], "textura": "minecraft:textures/block/magma.png", "uv_por_face": {"frente": [0, 0, 7, 4], "tras": [0, 0, 7, 4], "dir": [0, 0, 7, 4], "esq": [0, 0, 7, 4], "cima": [0, 0, 7, 7], "baixo": [0, 0, 7, 7]}, "brilha": true}]},
+  {"nome": "c_2", "pai": null, "pivo": [-8.0, -4.0, 7.0], "rotacao": [13.0, 0.0, 10.0], "caixas": [{"canto": [-2.0, 6.375, -2.0], "tamanho": [4, 17, 4], "crescer": [0.7, 6.375, 0.7], "uv": [0, 32], "textura": "minecraft:textures/entity/strider/strider.png"}], "blocos": [{"canto": [-3.3, 25.0, -3.3], "tamanho": [6.6, 4.0, 6.6], "textura": "minecraft:textures/block/magma.png", "uv_por_face": {"frente": [0, 0, 7, 4], "tras": [0, 0, 7, 4], "dir": [0, 0, 7, 4], "esq": [0, 0, 7, 4], "cima": [0, 0, 7, 7], "baixo": [0, 0, 7, 7]}, "brilha": true}]},
+  {"nome": "d", "pai": null, "pivo": [8.0, -4.0, 7.0], "rotacao": [13.0, 0.0, -10.0], "caixas": [{"canto": [-2.0, 6.375, -2.0], "tamanho": [4, 17, 4], "crescer": [0.7, 6.375, 0.7], "uv": [0, 55], "textura": "minecraft:textures/entity/strider/strider.png"}], "blocos": [{"canto": [-3.3, 25.0, -3.3], "tamanho": [6.6, 4.0, 6.6], "textura": "minecraft:textures/block/magma.png", "uv_por_face": {"frente": [0, 0, 7, 4], "tras": [0, 0, 7, 4], "dir": [0, 0, 7, 4], "esq": [0, 0, 7, 4], "cima": [0, 0, 7, 7], "baixo": [0, 0, 7, 7]}, "brilha": true}]}
+ ]
+}

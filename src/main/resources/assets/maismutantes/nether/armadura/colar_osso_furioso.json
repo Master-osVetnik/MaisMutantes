@@ -1,0 +1,16 @@
+{
+ "nome": "Osso Furioso, colar",
+ "preso_a": "corpo",
+ "origem": "pivô do corpo do jogador",
+ "tamanho_da_pele": [
+  128,
+  8
+ ],
+ "pele": "colar_osso_furioso.png",
+ "partes": [
+  {"nome": "colar", "pai": null, "pivo": [0.0, 0.0, 0.0], "rotacao": [0.0, 0.0, 0.0], "caixas": [{"canto": [-3.5, 0.0, 1.85], "tamanho": [7, 1, 1], "crescer": [0.2, -0.1, -0.2], "textura": "pele", "uv": [16, 0]}]},
+  {"nome": "colar/cd-1", "pai": "colar", "pivo": [-3.3, 0.15, -2.35], "rotacao": [0.0, 0.0, -33.0], "caixas": [{"canto": [-0.5, 0.1, -0.5], "tamanho": [1, 5, 1], "crescer": [-0.1, 0.1, -0.2], "textura": "pele", "uv": [0, 0]}]},
+  {"nome": "colar/cd1", "pai": "colar", "pivo": [3.3, 0.15, -2.35], "rotacao": [0.0, 0.0, 33.0], "caixas": [{"canto": [-0.5, 0.1, -0.5], "tamanho": [1, 5, 1], "crescer": [-0.1, 0.1, -0.2], "textura": "pele", "uv": [0, 0]}]},
+  {"nome": "colar/osso", "pai": "colar", "pivo": [0.0, 4.4, -2.6], "rotacao": [0.0, 0.0, 28.0], "caixas": [{"canto": [-1.5, 0.3, -0.32], "tamanho": [3, 3, 1], "crescer": [-0.2, -0.2, -0.25], "textura": "pele", "brilha": true, "uv": [4, 0]}, {"canto": [0.0, -0.6, -0.32], "tamanho": [1, 1, 1], "crescer": [0.2, 0.2, -0.25], "textura": "pele", "brilha": true, "uv": [32, 0]}, {"canto": [-0.5, 0.3, -0.5], "tamanho": [1, 3, 1], "crescer": [0.05, 0.2, -0.05], "textura": "pele", "uv": [12, 0]}, {"canto": [-1.0, 3.1, -0.5], "tamanho": [2, 1, 1], "crescer": [0.1, 0.0, 0.05], "textura": "pele", "uv": [36, 0]}, {"canto": [-1.0, -0.45, -0.5], "tamanho": [2, 1, 1], "crescer": [-0.05, -0.05, 0.05], "textura": "pele", "uv": [36, 0]}, {"canto": [-0.5, 1.3, -0.5], "tamanho": [1, 1, 1], "crescer": [0.2, -0.1, 0.05], "textura": "pele", "uv": [42, 0]}]}
+ ]
+}

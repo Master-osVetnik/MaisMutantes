@@ -1,0 +1,23 @@
+{
+ "nome": "Elmo de Presas, opção A",
+ "preso_a": "cabeça",
+ "origem": "pivô da cabeça do jogador (pescoço)",
+ "tamanho_da_pele": [
+  128,
+  32
+ ],
+ "pele": "elmo_de_presas.png",
+ "partes": [
+  {"nome": "elmo", "pai": null, "pivo": [0.0, 0.0, 0.0], "rotacao": [0.0, 0.0, 0.0], "caixas": [{"canto": [-4.5, -9.0, -4.5], "tamanho": [9, 4, 9], "crescer": [0.0, 0.0, 0.0], "textura": "pele", "uv": [0, 0]}, {"canto": [-4.5, -5.0, -0.5], "tamanho": [9, 3, 5], "crescer": [0.0, 0.0, 0.0], "textura": "pele", "uv": [72, 0]}, {"canto": [-4.5, -5.8, -4.5], "tamanho": [9, 1, 9], "crescer": [0.3, 0.3, 0.3], "textura": "pele", "uv": [36, 0]}, {"canto": [-1.0, -11.2, -3.6], "tamanho": [2, 2, 2], "crescer": [-0.2, 0.2, 0.1], "textura": "pele", "uv": [0, 13]}, {"canto": [-1.0, -10.9, -1.0], "tamanho": [2, 2, 2], "crescer": [-0.2, -0.1, 0.1], "textura": "pele", "uv": [0, 13]}, {"canto": [-1.0, -10.1, 1.6], "tamanho": [2, 1, 2], "crescer": [-0.2, 0.1, 0.1], "textura": "pele", "uv": [22, 13]}, {"canto": [-0.5, -11.0, -1.5], "tamanho": [1, 2, 1], "crescer": [0.0, -0.1, 0.0], "textura": "pele", "brilha": true, "uv": [30, 13]}, {"canto": [-0.5, -10.2, 1.1], "tamanho": [1, 1, 1], "crescer": [0.0, 0.1, 0.0], "textura": "pele", "brilha": true, "uv": [38, 13]}, {"canto": [-0.5, -9.9, 3.7], "tamanho": [1, 1, 1], "crescer": [0.0, -0.2, 0.0], "textura": "pele", "brilha": true, "uv": [38, 13]}]},
+  {"nome": "elmo/pr-10", "pai": "elmo", "pivo": [-4.6, -3.9, -1.6], "rotacao": [20.0, 0.0, -62.0], "caixas": [{"canto": [-1.0, -2.8, -1.0], "tamanho": [2, 3, 2], "crescer": [0.2, -0.2, 0.2], "textura": "pele", "uv": [100, 0]}]},
+  {"nome": "elmo/pr-10/pr-11", "pai": "elmo/pr-10", "pivo": [0.0, -2.3, 0.0], "rotacao": [28.0, 0.0, 34.0], "caixas": [{"canto": [-1.0, -2.9, -1.0], "tamanho": [2, 3, 2], "crescer": [0.05, -0.1, 0.05], "textura": "pele", "uv": [108, 0]}]},
+  {"nome": "elmo/pr-10/pr-11/pr-12", "pai": "elmo/pr-10/pr-11", "pivo": [0.0, -2.5, 0.0], "rotacao": [12.0, 0.0, 30.0], "caixas": [{"canto": [-1.0, -2.8, -1.0], "tamanho": [2, 3, 2], "crescer": [-0.2, -0.2, -0.2], "textura": "pele", "uv": [116, 0]}]},
+  {"nome": "elmo/pr-10/pr-11/pr-12/pr-13", "pai": "elmo/pr-10/pr-11/pr-12", "pivo": [0.0, -2.3, 0.0], "rotacao": [6.0, 0.0, 22.0], "caixas": [{"canto": [-0.5, -1.9, -0.5], "tamanho": [1, 2, 1], "crescer": [0.0, -0.1, 0.0], "textura": "pele", "uv": [34, 13]}]},
+  {"nome": "elmo/pr10", "pai": "elmo", "pivo": [4.6, -3.9, -1.6], "rotacao": [20.0, 0.0, 62.0], "caixas": [{"canto": [-1.0, -2.8, -1.0], "tamanho": [2, 3, 2], "crescer": [0.2, -0.2, 0.2], "textura": "pele", "uv": [100, 0]}]},
+  {"nome": "elmo/pr10/pr11", "pai": "elmo/pr10", "pivo": [0.0, -2.3, 0.0], "rotacao": [28.0, 0.0, -34.0], "caixas": [{"canto": [-1.0, -2.9, -1.0], "tamanho": [2, 3, 2], "crescer": [0.05, -0.1, 0.05], "textura": "pele", "uv": [108, 0]}]},
+  {"nome": "elmo/pr10/pr11/pr12", "pai": "elmo/pr10/pr11", "pivo": [0.0, -2.5, 0.0], "rotacao": [12.0, 0.0, -30.0], "caixas": [{"canto": [-1.0, -2.8, -1.0], "tamanho": [2, 3, 2], "crescer": [-0.2, -0.2, -0.2], "textura": "pele", "uv": [116, 0]}]},
+  {"nome": "elmo/pr10/pr11/pr12/pr13", "pai": "elmo/pr10/pr11/pr12", "pivo": [0.0, -2.3, 0.0], "rotacao": [6.0, 0.0, -22.0], "caixas": [{"canto": [-0.5, -1.9, -0.5], "tamanho": [1, 2, 1], "crescer": [0.0, -0.1, 0.0], "textura": "pele", "uv": [34, 13]}]},
+  {"nome": "elmo/or-1", "pai": "elmo", "pivo": [-4.5, -7.6, 1.4], "rotacao": [0.0, 0.0, -28.0], "caixas": [{"canto": [-3.9, 0.0, -1.5], "tamanho": [4, 1, 3], "crescer": [0.0, 0.0, 0.0], "textura": "pele", "uv": [8, 13]}]},
+  {"nome": "elmo/or1", "pai": "elmo", "pivo": [4.5, -7.6, 1.4], "rotacao": [0.0, 0.0, 28.0], "caixas": [{"canto": [-0.1, 0.0, -1.5], "tamanho": [4, 1, 3], "crescer": [0.0, 0.0, 0.0], "textura": "pele", "uv": [8, 13]}]}
+ ]
+}

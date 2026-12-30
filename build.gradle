@@ -1,0 +1,63 @@
+plugins {
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+}
+
+version = '0.5.0+mc1.20.1'
+group = 'maismutantes'
+base { archivesName = 'MaisMutantes' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    copyIdeResources = true
+
+    runs {
+        configureEach {
+            property 'forge.logging.console.level', 'info'
+            property 'forge.enabledGameTestNamespaces', 'maismutantes'
+            // Os mixins do Mutant Monsters precisam dos nomes traduzidos no desenvolvimento
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${layout.buildDirectory.get()}/createSrgToMcp/output.srg"
+            property 'maismutantes.comMM', project.hasProperty('comMM').toString()
+            jvmArg '-Xmx2G'
+            args '-mixin.config=maismutantes.mixins.json'
+            mods {
+                maismutantes {
+                    source sourceSets.main
+                    source sourceSets.test      // as provas só existem no desenvolvimento, nunca no jar
+                }
+            }
+        }
+        gameTestServer { workingDirectory project.file(project.hasProperty('comMM') ? 'run/gametest-com-mm' : 'run/gametest-sem-mm') }
+    }
+}
+
+repositories {
+    mavenCentral()
+    flatDir { dir 'libs' }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.28'
+    compileOnly 'local:jei:15.20.0.130'
+    compileOnly 'local:curios:5.14.1'
+    // -PcomMM: os testes rodam com o Mutant Monsters instalado (jars copiados pelo roteiro para libs/, fora do nosso jar)
+    if (project.hasProperty('comMM')) {
+        runtimeOnly fg.deobf('local:mutantmonsters:8.0.8')
+        runtimeOnly fg.deobf('local:puzzleslib:8.1.36')
+        runtimeOnly fg.deobf('local:curios:5.14.1')
+    }
+    testCompileOnly 'local:curios:5.14.1'
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.10.2'
+}
+
+test { useJUnitPlatform() }
+
+jar {
+    from('LICENSE.md') { into 'META-INF' }
+    manifest { attributes 'MixinConfigs': 'maismutantes.mixins.json' }
+    finalizedBy 'reobfJar'
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

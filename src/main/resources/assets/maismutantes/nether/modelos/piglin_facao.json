@@ -1,0 +1,37 @@
+{
+ "nome": "Piglin, versão A (Facão)",
+ "unidade": "1 = 1/16 de bloco; y cresce para baixo; frente = z negativo; chão em y=24",
+ "rotacao": "graus, na ordem do ModelPart (aplica x, depois y, depois z)",
+ "escala_no_jogo": 1.0,
+ "altura_em_blocos": 2.52,
+ "tamanho_da_pele": [
+  128,
+  64
+ ],
+ "pele": {
+  "normal": "piglin.receita.json"
+ },
+ "texturas_do_minecraft": {
+  "minecraft:textures/entity/piglin/piglin.png": [
+   64,
+   64
+  ]
+ },
+ "partes": [
+  {"nome": "raiz", "pai": null, "pivo": [0.0, 24.0, 0.0], "rotacao": [0.0, 0.0, 0.0], "escala": 1.35},
+  {"nome": "raiz/c", "pai": "raiz", "pivo": [0.0, -10.0, 0.0], "rotacao": [6.0, 0.0, 0.0], "caixas": [{"canto": [-5.0, -5.0, -3.0], "tamanho": [10, 5, 6], "crescer": [0.0, 0.0, 0.0], "textura": "pele", "uv": [40, 20]}, {"canto": [-5.0, -3.0, -3.0], "tamanho": [10, 3, 6], "crescer": [0.6, 0.6, 0.6], "textura": "pele", "uv": [56, 34]}]},
+  {"nome": "raiz/c/t", "pai": "raiz/c", "pivo": [0.0, -4.0, 0.0], "rotacao": [8.0, 0.0, 0.0], "caixas": [{"canto": [-7.0, -9.0, -4.5], "tamanho": [14, 9, 9], "crescer": [0.0, 0.0, 0.0], "textura": "pele", "uv": [70, 0]}, {"canto": [-3.5, -8.6, -5.4], "tamanho": [7, 6, 1], "crescer": [0.0, 0.0, 0.0], "textura": "pele", "uv": [108, 34]}, {"canto": [-5.5, -1.5, -3.5], "tamanho": [11, 3, 7], "crescer": [0.0, 0.0, 0.0], "textura": "pele", "uv": [0, 34]}, {"canto": [-7.5, -9.6, -5.0], "tamanho": [15, 10, 10], "crescer": [0.25, 0.25, 0.25], "textura": "pele", "uv": [0, 0]}, {"canto": [-7.4, -9.62, -5.0], "tamanho": [4, 1, 10], "crescer": [0.25, 0.25, 0.25], "textura": "pele", "uv": [72, 20]}, {"canto": [3.4, -9.62, -5.0], "tamanho": [4, 1, 10], "crescer": [0.25, 0.25, 0.25], "textura": "pele", "uv": [72, 20]}]},
+  {"nome": "raiz/c/t/cabeca", "pai": "raiz/c/t", "pivo": [0.0, -8.5, -4.0], "rotacao": [-12.0, 0.0, 0.0], "caixas": [{"canto": [-5.0, -8.0, -4.0], "tamanho": [10, 8, 8], "crescer": [0.0, 0.0, 0.0], "uv": [0, 0], "textura": "minecraft:textures/entity/piglin/piglin.png"}, {"canto": [-2.0, -4.0, -5.0], "tamanho": [4, 4, 1], "crescer": [0.0, 0.0, 0.0], "uv": [31, 1], "textura": "minecraft:textures/entity/piglin/piglin.png"}]},
+  {"nome": "raiz/c/t/cabeca/oe", "pai": "raiz/c/t/cabeca", "pivo": [4.5, -6.0, 0.0], "rotacao": [0.0, 0.0, -30.0], "caixas": [{"canto": [0.0, 0.0, -2.0], "tamanho": [1, 5, 4], "crescer": [0.0, 0.0, 0.0], "uv": [51, 6], "textura": "minecraft:textures/entity/piglin/piglin.png"}]},
+  {"nome": "raiz/c/t/cabeca/od", "pai": "raiz/c/t/cabeca", "pivo": [-4.5, -6.0, 0.0], "rotacao": [0.0, 0.0, 30.0], "caixas": [{"canto": [-1.0, 0.0, -2.0], "tamanho": [1, 5, 4], "crescer": [0.0, 0.0, 0.0], "uv": [39, 6], "textura": "minecraft:textures/entity/piglin/piglin.png"}]},
+  {"nome": "raiz/c/t/cabeca/olho-1", "pai": "raiz/c/t/cabeca", "pivo": [-5.0, -6.0, -4.0], "rotacao": [0.0, 0.0, 0.0], "caixas": [{"canto": [0.0, 0.0, -0.56], "tamanho": [3, 2, 1], "crescer": [0.0, 0.0, -0.44], "textura": "pele", "brilha": true, "uv": [30, 44]}, {"canto": [-0.56, 0.0, -0.12], "tamanho": [1, 2, 2], "crescer": [-0.44, 0.0, 0.0], "textura": "pele", "brilha": true, "uv": [20, 44]}]},
+  {"nome": "raiz/c/t/cabeca/olho1", "pai": "raiz/c/t/cabeca", "pivo": [5.0, -6.0, -4.0], "rotacao": [0.0, 0.0, 0.0], "caixas": [{"canto": [-3.0, 0.0, -0.56], "tamanho": [3, 2, 1], "crescer": [0.0, 0.0, -0.44], "textura": "pele", "brilha": true, "uv": [38, 44]}, {"canto": [-0.44, 0.0, -0.12], "tamanho": [1, 2, 2], "crescer": [-0.44, 0.0, 0.0], "textura": "pele", "brilha": true, "uv": [20, 44]}]},
+  {"nome": "raiz/c/t/cabeca/pr-1", "pai": "raiz/c/t/cabeca", "pivo": [-2.6, -0.3, -4.9], "rotacao": [18.0, 0.0, -24.0], "caixas": [{"canto": [-0.5, -3.0, -0.5], "tamanho": [1, 3, 1], "crescer": [0.0, 0.0, 0.0], "textura": "pele", "uv": [26, 44]}]},
+  {"nome": "raiz/c/t/cabeca/pr1", "pai": "raiz/c/t/cabeca", "pivo": [2.6, -0.3, -4.9], "rotacao": [18.0, 0.0, 24.0], "caixas": [{"canto": [-0.5, -3.0, -0.5], "tamanho": [1, 3, 1], "crescer": [0.0, 0.0, 0.0], "textura": "pele", "uv": [26, 44]}]},
+  {"nome": "raiz/c/t/b1", "pai": "raiz/c/t", "pivo": [-10.6, -6.0, 0.0], "rotacao": [-30.0, 0.0, 12.0], "caixas": [{"canto": [-2.5, -2.0, -2.5], "tamanho": [5, 14, 5], "crescer": [0.0, 0.0, 0.0], "textura": "pele", "uv": [50, 0]}, {"canto": [-2.5, 12.0, -2.5], "tamanho": [5, 2, 5], "crescer": [0.12, 0.12, 0.12], "textura": "pele", "uv": [0, 44]}]},
+  {"nome": "raiz/c/t/b1/mao", "pai": "raiz/c/t/b1", "pivo": [0.0, 12.0, 0.0], "rotacao": [38.0, 0.0, -14.0], "arma": "facao"},
+  {"nome": "raiz/c/t/b2", "pai": "raiz/c/t", "pivo": [10.6, -6.0, 0.0], "rotacao": [12.0, 0.0, -14.0], "caixas": [{"canto": [-2.5, -2.0, -2.5], "tamanho": [5, 14, 5], "crescer": [0.0, 0.0, 0.0], "textura": "pele", "uv": [50, 0]}, {"canto": [-2.5, 12.0, -2.5], "tamanho": [5, 2, 5], "crescer": [0.12, 0.12, 0.12], "textura": "pele", "uv": [0, 44]}, {"canto": [-2.5, -2.2, -2.5], "tamanho": [5, 6, 5], "crescer": [0.9, 0.9, 0.9], "textura": "pele", "uv": [100, 20]}]},
+  {"nome": "raiz/pd", "pai": "raiz", "pivo": [-3.6, -11.0, 0.0], "rotacao": [8.0, 0.0, 4.0], "caixas": [{"canto": [-2.5, 0.0, -2.5], "tamanho": [5, 4, 5], "crescer": [0.1, 0.1, 0.1], "textura": "pele", "uv": [88, 34]}, {"canto": [-2.5, 0.0, -2.5], "tamanho": [5, 9, 5], "crescer": [0.0, 0.0, 0.0], "textura": "pele", "uv": [0, 20]}, {"canto": [-2.5, 9.0, -2.5], "tamanho": [5, 2, 5], "crescer": [0.12, 0.12, 0.12], "textura": "pele", "uv": [0, 44]}, {"canto": [-2.5, 0.0, -2.5], "tamanho": [5, 5, 5], "crescer": [0.55, 0.55, 0.55], "textura": "pele", "uv": [36, 34]}]},
+  {"nome": "raiz/pe", "pai": "raiz", "pivo": [3.6, -11.0, 0.0], "rotacao": [-8.0, 0.0, -4.0], "caixas": [{"canto": [-2.5, 0.0, -2.5], "tamanho": [5, 4, 5], "crescer": [0.1, 0.1, 0.1], "textura": "pele", "uv": [88, 34]}, {"canto": [-2.5, 0.0, -2.5], "tamanho": [5, 9, 5], "crescer": [0.0, 0.0, 0.0], "textura": "pele", "uv": [0, 20]}, {"canto": [-2.5, 9.0, -2.5], "tamanho": [5, 2, 5], "crescer": [0.12, 0.12, 0.12], "textura": "pele", "uv": [0, 44]}, {"canto": [-2.5, 0.0, -2.5], "tamanho": [5, 9, 5], "crescer": [0.55, 0.55, 0.55], "textura": "pele", "uv": [20, 20]}]}
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "nome": "Piglin Bárbaro, versão C (Duplo e Gancho)",
+ "unidade": "1 = 1/16 de bloco; y cresce para baixo; frente = z negativo; chão em y=24",
+ "rotacao": "graus, na ordem do ModelPart (aplica x, depois y, depois z)",
+ "escala_no_jogo": 1.0,
+ "altura_em_blocos": 3.54,
+ "tamanho_da_pele": [
+  128,
+  4
+ ],
+ "pele": {
+  "normal": "barbaro.png"
+ },
+ "texturas_do_minecraft": {
+  "minecraft:textures/block/gilded_blackstone.png": [
+   16,
+   16
+  ],
+  "minecraft:textures/entity/hoglin/hoglin.png": [
+   128,
+   64
+  ],
+  "minecraft:textures/entity/piglin/piglin_brute.png": [
+   64,
+   64
+  ],
+  "minecraft:textures/models/armor/netherite_layer_1.png": [
+   64,
+   32
+  ]
+ },
+ "partes": [
+  {"nome": "c", "pai": null, "pivo": [0.0, -17.0052, 2.9743], "rotacao": [21.0, 0.0, 0.0], "caixas": [{"canto": [-4.0, 4.5, -2.0], "tamanho": [8, 12, 4], "crescer": [9.2, 4.5, 4.2], "uv": [16, 16], "textura": "minecraft:textures/entity/piglin/piglin_brute.png"}, {"canto": [-4.0, 4.5, -2.0], "tamanho": [8, 12, 4], "crescer": [10.355, 5.655, 5.355], "uv": [16, 32], "textura": "minecraft:textures/entity/piglin/piglin_brute.png"}]},
+  {"nome": "c/cabeca", "pai": "c", "pivo": [0.0, 5.0, -8.0], "rotacao": [-22.0, 0.0, 0.0], "caixas": [{"canto": [-5.0, -9.8, -4.0], "tamanho": [10, 8, 8], "crescer": [2.25, 1.8, 1.8], "uv": [0, 0], "textura": "minecraft:textures/entity/piglin/piglin_brute.png"}, {"canto": [-2.0, -4.9, -7.025], "tamanho": [4, 4, 1], "crescer": [0.9, 0.9, 0.225], "uv": [31, 1], "textura": "minecraft:textures/entity/piglin/piglin_brute.png"}]},
+  {"nome": "c/cabeca/oe", "pai": "c/cabeca", "pivo": [6.525, -8.7, 0.0], "rotacao": [0.0, 0.0, -30.0], "caixas": [{"canto": [0.225, 1.125, -2.0], "tamanho": [1, 5, 4], "crescer": [0.225, 1.125, 0.9], "uv": [51, 6], "textura": "minecraft:textures/entity/piglin/piglin_brute.png"}]},
+  {"nome": "c/cabeca/od", "pai": "c/cabeca", "pivo": [-6.525, -8.7, 0.0], "rotacao": [0.0, 0.0, 30.0], "caixas": [{"canto": [-1.225, 1.125, -2.0], "tamanho": [1, 5, 4], "crescer": [0.225, 1.125, 0.9], "uv": [39, 6], "textura": "minecraft:textures/entity/piglin/piglin_brute.png"}]},
+  {"nome": "c/cabeca/olho-1", "pai": "c/cabeca", "pivo": [-7.25, -8.7, -5.8], "rotacao": [0.0, 0.0, 0.0], "caixas": [{"canto": [0.675, 0.45, -0.587], "tamanho": [3, 2, 1], "crescer": [0.675, 0.45, -0.413], "textura": "pele", "brilha": true, "uv": [6, 0]}, {"canto": [-0.587, 0.45, 0.276], "tamanho": [1, 2, 2], "crescer": [-0.413, 0.45, 0.45], "textura": "pele", "brilha": true, "uv": [0, 0]}]},
+  {"nome": "c/cabeca/olho1", "pai": "c/cabeca", "pivo": [7.25, -8.7, -5.8], "rotacao": [0.0, 0.0, 0.0], "caixas": [{"canto": [-3.675, 0.45, -0.587], "tamanho": [3, 2, 1], "crescer": [0.675, 0.45, -0.413], "textura": "pele", "brilha": true, "uv": [14, 0]}, {"canto": [-0.413, 0.45, 0.276], "tamanho": [1, 2, 2], "crescer": [-0.413, 0.45, 0.45], "textura": "pele", "brilha": true, "uv": [0, 0]}]},
+  {"nome": "c/cabeca/pr-1", "pai": "c/cabeca", "pivo": [-3.77, -0.58, -7.25], "rotacao": [12.0, 0.0, -34.0], "caixas": [{"canto": [-0.5, -3.5375, -0.5], "tamanho": [1, 2, 1], "crescer": [0.5875, 1.5375, 0.5875], "uv": [2, 0], "textura": "minecraft:textures/entity/piglin/piglin_brute.png"}]},
+  {"nome": "c/cabeca/pr1", "pai": "c/cabeca", "pivo": [3.77, -0.58, -7.25], "rotacao": [12.0, 0.0, 34.0], "caixas": [{"canto": [-0.5, -3.5375, -0.5], "tamanho": [1, 2, 1], "crescer": [0.5875, 1.5375, 0.5875], "uv": [2, 4], "textura": "minecraft:textures/entity/piglin/piglin_brute.png"}]},
+  {"nome": "c/om-1", "pai": "c", "pivo": [-16.5, 0.0, 0.0], "rotacao": [0.0, 0.0, -14.0], "blocos": [{"canto": [-5.5, -6.0, -5.5], "tamanho": [11.0, 11.0, 11.0], "textura": "minecraft:textures/block/gilded_blackstone.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16], "dir": [0, 0, 16, 16], "esq": [0, 0, 16, 16], "cima": [0, 0, 16, 16], "baixo": [0, 0, 16, 16]}}]},
+  {"nome": "c/om-1/cha-1", "pai": "c/om-1", "pivo": [-3.0, -5.0, 0.0], "rotacao": [0.0, 0.0, -24.0], "caixas": [{"canto": [-1.0, -11.55, -1.0], "tamanho": [2, 11, 2], "crescer": [0.5, 0.55, 0.5], "uv": [10, 13], "textura": "minecraft:textures/entity/hoglin/hoglin.png"}]},
+  {"nome": "c/om-1/chb-1", "pai": "c/om-1", "pivo": [2.5, -5.0, 3.0], "rotacao": [0.0, 0.0, -6.0], "caixas": [{"canto": [-1.0, -9.625, -1.0], "tamanho": [2, 11, 2], "crescer": [0.5, -1.375, 0.5], "uv": [10, 13], "textura": "minecraft:textures/entity/hoglin/hoglin.png"}]},
+  {"nome": "c/om1", "pai": "c", "pivo": [16.5, 0.0, 0.0], "rotacao": [0.0, 0.0, 14.0], "blocos": [{"canto": [-5.5, -6.0, -5.5], "tamanho": [11.0, 11.0, 11.0], "textura": "minecraft:textures/block/gilded_blackstone.png", "uv_por_face": {"frente": [0, 0, 16, 16], "tras": [0, 0, 16, 16], "dir": [0, 0, 16, 16], "esq": [0, 0, 16, 16], "cima": [0, 0, 16, 16], "baixo": [0, 0, 16, 16]}}]},
+  {"nome": "c/om1/cha1", "pai": "c/om1", "pivo": [3.0, -5.0, 0.0], "rotacao": [0.0, 0.0, 24.0], "caixas": [{"canto": [-1.0, -11.55, -1.0], "tamanho": [2, 11, 2], "crescer": [0.5, 0.55, 0.5], "uv": [10, 13], "textura": "minecraft:textures/entity/hoglin/hoglin.png"}]},
+  {"nome": "c/om1/chb1", "pai": "c/om1", "pivo": [-2.5, -5.0, 3.0], "rotacao": [0.0, 0.0, 6.0], "caixas": [{"canto": [-1.0, -9.625, -1.0], "tamanho": [2, 11, 2], "crescer": [0.5, -1.375, 0.5], "uv": [10, 13], "textura": "minecraft:textures/entity/hoglin/hoglin.png"}]},
+  {"nome": "c/b-1", "pai": "c", "pivo": [-16.0, 5.0, 0.0], "rotacao": [-46.0, 0.0, 14.0], "caixas": [{"canto": [-4.5, 3.0, -2.0], "tamanho": [4, 12, 4], "crescer": [3.0, 7.5, 3.0], "uv": [40, 16], "textura": "minecraft:textures/entity/piglin/piglin_brute.png"}, {"canto": [-4.5, 3.0, -2.0], "tamanho": [4, 12, 4], "crescer": [3.875, 8.375, 3.875], "uv": [40, 32], "textura": "minecraft:textures/entity/piglin/piglin_brute.png"}, {"canto": [-4.5, 3.0, -2.0], "tamanho": [4, 12, 4], "crescer": [3.9, 8.4, 3.9], "uv": [40, 16], "textura": "minecraft:textures/models/armor/netherite_layer_1.png"}]},
+  {"nome": "c/b-1/mao", "pai": "c/b-1", "pivo": [-2.5, 20.0, 0.0], "rotacao": [44.0, 0.0, -34.0], "escala": 1.45, "arma": "duplo"},
+  {"nome": "c/b1", "pai": "c", "pivo": [16.0, 5.0, 0.0], "rotacao": [-46.0, 0.0, -14.0], "caixas": [{"canto": [0.5, 3.0, -2.0], "tamanho": [4, 12, 4], "crescer": [3.0, 7.5, 3.0], "uv": [32, 48], "textura": "minecraft:textures/entity/piglin/piglin_brute.png"}, {"canto": [0.5, 3.0, -2.0], "tamanho": [4, 12, 4], "crescer": [3.875, 8.375, 3.875], "uv": [48, 48], "textura": "minecraft:textures/entity/piglin/piglin_brute.png"}, {"canto": [0.5, 3.0, -2.0], "tamanho": [4, 12, 4], "crescer": [3.9, 8.4, 3.9], "uv": [40, 16], "textura": "minecraft:textures/models/armor/netherite_layer_1.png", "espelhada": true}]},
+  {"nome": "c/b1/mao", "pai": "c/b1", "pivo": [2.5, 20.0, 0.0], "rotacao": [44.0, 0.0, 34.0], "escala": 1.45, "arma": "gancho"},
+  {"nome": "c/es0", "pai": "c", "pivo": [0.0, 3.0, 6.0], "rotacao": [55.0, 0.0, 0.0], "caixas": [{"canto": [-1.0, -10.45, -1.0], "tamanho": [2, 11, 2], "crescer": [0.6, -0.55, 0.6], "uv": [10, 13], "textura": "minecraft:textures/entity/hoglin/hoglin.png"}]},
+  {"nome": "c/es1", "pai": "c", "pivo": [0.0, 9.0, 6.0], "rotacao": [55.0, 0.0, 0.0], "caixas": [{"canto": [-1.0, -9.9, -1.0], "tamanho": [2, 11, 2], "crescer": [0.6, -1.1, 0.6], "uv": [10, 13], "textura": "minecraft:textures/entity/hoglin/hoglin.png"}]},
+  {"nome": "c/es2", "pai": "c", "pivo": [0.0, 15.0, 6.0], "rotacao": [55.0, 0.0, 0.0], "caixas": [{"canto": [-1.0, -8.8, -1.0], "tamanho": [2, 11, 2], "crescer": [0.6, -2.2, 0.6], "uv": [10, 13], "textura": "minecraft:textures/entity/hoglin/hoglin.png"}]},
+  {"nome": "pd", "pai": null, "pivo": [-7.5, 5.4, 0.0], "rotacao": [0.0, 0.0, 5.0], "caixas": [{"canto": [-2.0, 3.3, -2.0], "tamanho": [4, 12, 4], "crescer": [2.6, 3.3, 2.6], "uv": [0, 16], "textura": "minecraft:textures/entity/piglin/piglin_brute.png"}, {"canto": [-2.0, 3.3, -2.0], "tamanho": [4, 12, 4], "crescer": [3.405, 4.105, 3.405], "uv": [0, 32], "textura": "minecraft:textures/entity/piglin/piglin_brute.png"}]},
+  {"nome": "pe", "pai": null, "pivo": [7.5, 5.4, 0.0], "rotacao": [0.0, 0.0, -5.0], "caixas": [{"canto": [-2.0, 3.3, -2.0], "tamanho": [4, 12, 4], "crescer": [2.6, 3.3, 2.6], "uv": [16, 48], "textura": "minecraft:textures/entity/piglin/piglin_brute.png"}, {"canto": [-2.0, 3.3, -2.0], "tamanho": [4, 12, 4], "crescer": [3.405, 4.105, 3.405], "uv": [0, 48], "textura": "minecraft:textures/entity/piglin/piglin_brute.png"}]}
+ ]
+}

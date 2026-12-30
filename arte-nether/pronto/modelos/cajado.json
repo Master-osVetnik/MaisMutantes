@@ -1,0 +1,36 @@
+{
+ "nome": "Cajado do Esqueleto Wither, opção C: o modelo 3D também é o ícone",
+ "origem": "ponto da mão; y cresce para baixo",
+ "na_mao": {
+  "escala": 1.05,
+  "inclinacao_x": 28
+ },
+ "no_inventario": {
+  "explicacao": "valores para o display.gui do Minecraft (y para cima), com a origem do modelo no centro do bloco",
+  "rotation": [
+   -3.2081,
+   -29.5276,
+   -45.2689
+  ],
+  "translation": [
+   -0.7973,
+   -0.6818,
+   0.0
+  ],
+  "scale": 0.6025,
+  "luz": "máxima, sem sombra: gui_light front"
+ },
+ "texturas_do_minecraft": {
+  "minecraft:textures/entity/skeleton/wither_skeleton.png": [
+   64,
+   32
+  ],
+  "minecraft:textures/entity/wither/wither.png": [
+   64,
+   64
+  ]
+ },
+ "partes": [
+  {"nome": "cajado", "pai": null, "pivo": [0.0, 0.0, 0.0], "rotacao": [0.0, 0.0, 0.0], "caixas": [{"canto": [-1.0, -11.0, -1.0], "tamanho": [2, 12, 2], "crescer": [-0.2, 1.0, -0.2], "uv": [0, 16], "textura": "minecraft:textures/entity/skeleton/wither_skeleton.png"}, {"canto": [-1.0, 3.0, -1.0], "tamanho": [2, 12, 2], "crescer": [-0.2, 1.0, -0.2], "uv": [0, 16], "textura": "minecraft:textures/entity/skeleton/wither_skeleton.png"}, {"canto": [-1.5, -4.5, -1.5], "tamanho": [3, 10, 3], "crescer": [-0.2, -3.0, -0.2], "uv": [0, 22], "textura": "minecraft:textures/entity/wither/wither.png"}, {"canto": [-10.0, -13.75, -1.5], "tamanho": [20, 3, 3], "crescer": [-7.4, -0.75, -0.1], "uv": [0, 16], "textura": "minecraft:textures/entity/wither/wither.png"}, {"canto": [-4.0, -19.3, -4.0], "tamanho": [8, 8, 8], "crescer": [-1.7, -1.7, -1.7], "uv": [0, 0], "textura": "minecraft:textures/entity/wither/wither.png"}]}
+ ]
+}

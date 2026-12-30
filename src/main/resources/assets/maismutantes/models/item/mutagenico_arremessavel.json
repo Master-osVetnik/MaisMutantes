@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "maismutantes:item/mutagenico_arremessavel",
+  "layer1": "minecraft:item/splash_potion"
+ }
+}

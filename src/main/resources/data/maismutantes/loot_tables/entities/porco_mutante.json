@@ -1,0 +1,46 @@
+{
+ "type": "minecraft:entity",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "maismutantes:pernil_mutante"
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:killed_by_player"
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:porkchop",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 8,
+        "max": 14
+       }
+      },
+      {
+       "function": "minecraft:looting_enchant",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 0,
+        "max": 2
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
