@@ -40,10 +40,16 @@ O jar sai em `build/libs/`. Este repositório tem só o código e os desenhos, s
 
 ## Desenhos e rascunhos
 
-As pastas `arte*` guardam o processo: propostas, versões recusadas, animações e os scripts em Python que geram modelos e texturas. `arte-futuro` tem bichos que ainda não estão no jogo, como o Esqueleto e o Golem de Ferro.
+As pastas `arte*` guardam o processo: propostas, versões recusadas, animações e os scripts em Python que geram modelos e texturas. `arte-futuro` tem bichos que ainda não estão no jogo, como o Esqueleto (com os ícones dos 5 arcos) e o Golem de Ferro. `arte-rascunhos` junta estudos soltos.
 
-Algumas imagens mostram os mutantes ao lado de blocos e bichos do Minecraft, só para comparar; esses elementos são da Mojang. Os scripts leem as texturas de uma cópia instalada do jogo, que não vem aqui. O arquivo `modelos.json`, também tirado do jogo, ficou de fora: `arte-futuro/Extrai.java` o gera.
+**Sobre o Minecraft nos desenhos:** as texturas do mod, em `src/`, são nossas. Já vários estudos, principalmente os de `arte-nether` e parte de `arte-futuro` e `arte-rascunhos`, foram montados com texturas do próprio Minecraft, e outros mostram blocos e bichos do jogo ao lado. Essas texturas são da Mojang, e a licença abaixo não vale para elas. Os scripts leem as texturas de uma cópia instalada do jogo, que não vem aqui. O arquivo `modelos.json`, também tirado do jogo, ficou de fora: `arte-futuro/Extrai.java` o gera.
 
 ## Licença
 
-[PolyForm Noncommercial 1.0.0](LICENSE.md): pode usar, modificar e compartilhar, mas não vender.
+**Use e abuse. Não venda. Dê os créditos.**
+
+- **Pode:** jogar, pôr em modpack gratuito, estudar, modificar e compartilhar, o código e os desenhos.
+- **Não pode:** vender nem usar para fins comerciais, do jeito que está ou modificado.
+- **Créditos:** ao compartilhar, mantenha o arquivo de licença e o aviso "Copyright 2026 Master-osVetnik (https://github.com/Master-osVetnik/MaisMutantes)".
+
+Este é só o resumo. O que vale é o texto completo da [PolyForm Noncommercial 1.0.0](LICENSE.md).
